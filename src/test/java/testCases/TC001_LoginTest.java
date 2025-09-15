@@ -3,7 +3,7 @@ package testCases;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 import pageObjects.LoginPage;
-import pageObjects.InventoryPage;
+import pageObjects.SwagLabsHomePage;
 import testBase.BaseClass;
 
 public class TC001_LoginTest extends BaseClass {
@@ -21,7 +21,7 @@ public class TC001_LoginTest extends BaseClass {
             logger.info("Login action performed");
 
             // Inventory Page validation
-            InventoryPage invPage = new InventoryPage(driver);
+            SwagLabsHomePage invPage = new SwagLabsHomePage(driver);
             boolean isInventoryLoaded = invPage.getAllItems().size() > 0;
 
             Assert.assertTrue(isInventoryLoaded, "Login failed - Inventory page not loaded");
