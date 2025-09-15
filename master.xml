@@ -10,9 +10,14 @@
     <parameter name="browser" value="chrome"/>
      
     <classes>
+<<<<<<< HEAD
      <!--  <class name="testCases.TC001_AccountRegistrationTest"/>  -->
       <!--  <class name="testCases.TC001_LoginTest"/>  -->
        <class name="testCases.TC002_LoginDDT"/>   
+=======
+      <class name="testCases.TC001_LoginTest"/>  
+     <!--  <class name="testCases.TC002_LoginDDT"/>   -->
+>>>>>>> ae1cefe32f9923006b4f452fd305595a878aef0a
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->
